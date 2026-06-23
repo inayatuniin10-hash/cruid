@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="30dp"
+    tools:context=".MainActivity">
+    
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/etTitle"
+        android:hint="Judul tugas"/>
+    
+    <EditText
+        android:id="@+id/etDescription"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:hint="Deskrpsi tugas"/>
+   
+    <LinearLayout    
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp"
+        android:gravity="center">
+    
+   <Button
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:id="@+id/btnUpdate"
+       android:layout_weight="1"
+       android:text="Ubah (U)"/>
+
+    <Button
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:id="@+id/btnSave"
+        android:layout_weight="1"
+        android:text="Simpan(C)"/>
+    
+    </LinearLayout>
+
+<TextView
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="daftar tugas (R &amp; D):"
+android:textStyle="bold"
+android:layout_marginTop="20dp"/>
+
+<ScrollView
+    android:layout_height="match_parent"
+    android:layout_width="match_parent"
+    android:layout_marginTop="10dp">
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:id="@+id/tvDisplay"
+    android:text="Belum ada data"
+    android:textSize="16sp"/>
+</ScrollView>
+
+
+</LinearLayout>
